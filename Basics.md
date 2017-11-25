@@ -1,6 +1,6 @@
 1. To be done once, in Terminal:
 
-   `cd /Users/arielm/DEV/chronotext-cross`
+   `cd chronotext-cross`
 
    `source setup.sh`
 
