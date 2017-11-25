@@ -3,3 +3,5 @@
 [How to import a project into CLION](https://github.com/arielm/chronotext-cross/wiki/How-to-import-a-project-into-CLION)
 
 [How to duplicate a CLION project](https://github.com/arielm/chronotext-cross/wiki/How-to-duplicate-a-CLION-project)
+
+[How to rebuild the chronotext-cross library](https://github.com/arielm/chronotext-cross/wiki/How-to-rebuild-the-chronotext-cross-library)
