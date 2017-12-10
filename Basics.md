@@ -1,3 +1,11 @@
+**Prerequisites (alternative versions may work)**
+- Development environment:
+  - OSX 10.10.3
+  - [CMake](http://www.cmake.org)
+  - [Ninja](https://ninja-build.org)
+
+**Starting point**
+
 1. To be done once, in Terminal:
 
    ```
