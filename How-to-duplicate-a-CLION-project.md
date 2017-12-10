@@ -1,4 +1,4 @@
-1. Duplicate the '/Users/arielm/DEV/chronotext-cross/tests/TestingLighting' folder.
+1. Duplicate the 'chronotext-cross/tests/TestingLighting' folder.
 
 1. Rename the folder to 'TestingLighting2'.
 
