@@ -1,8 +1,8 @@
 **Prerequisites (alternative versions may work)**
 - Development environment:
-  - OSX 10.10.3
-  - [CMake](http://www.cmake.org)
-  - [Ninja](https://ninja-build.org)
+  - OSX 10.12.6
+  - [CMake 3.10](http://www.cmake.org)
+  - [Ninja 1.8.2](https://ninja-build.org)
 
 **Starting point**
 
@@ -13,9 +13,9 @@
    source setup.sh
    ```
 
-1. In order to run a sketch (e.g. for Android) from Terminal:
+1. In order to run a sketch (e.g. for OSX) from Terminal:
 
    ```
    cd $CROSS_PATH/tests/TestingLighting
-   RUN_TEST -DPLATFORM=android
+   RUN_TEST -DPLATFORM=osx
    ```
