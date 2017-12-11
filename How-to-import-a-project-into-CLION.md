@@ -3,6 +3,7 @@
 2. Open the 'CLION/Preferences...' menu and fill it as follows:
 
 ![](https://github.com/arielm/chronotext-cross/blob/master/documentation/preferences.png)
+CMake options: -DRUN=EXE -DCLION=ON -DPLATFORM=osx -DCMAKE_CXX_FLAGS="-std=c++14"
 
 ![](https://github.com/arielm/chronotext-cross/blob/master/documentation/environment.png)
 
