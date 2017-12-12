@@ -3,6 +3,11 @@
   - OSX 10.12.6
   - [CMake 3.10](http://www.cmake.org)
   - [Ninja 1.8.2](https://ninja-build.org)
+- OSX and iOS platforms:
+  - XCode 9.1
+  - Command line tools
+- iOS platform:
+  - [ios-deploy](https://github.com/phonegap/ios-deploy)
 
 **Starting point**
 
@@ -19,3 +24,11 @@
    cd $CROSS_PATH/tests/TestingLighting
    RUN_TEST -DPLATFORM=osx
    ```
+
+**Requirement for iOS**
+
+To be done once, in Terminal:
+   ```
+   export IOS_DEV_TEAM=??????????
+   ```
+The 10 characters identifier corresponds to your own [iOS Team ID](https://developer.apple.com/account/#/membership).
