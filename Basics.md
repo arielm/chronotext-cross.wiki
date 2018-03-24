@@ -8,6 +8,8 @@
   - Command line tools
 - iOS platform:
   - [ios-deploy](https://github.com/phonegap/ios-deploy)
+- Emscripten and Windows/MXE:
+  - Instructions TBD
 
 **Starting point**
 
