@@ -15,7 +15,7 @@
 
 **Starting point**
 
-1. To be done once, in Terminal:
+1. To be done each time Terminal is started:
 
    ```
    cd chronotext-cross
@@ -28,6 +28,15 @@
    cd $CROSS_PATH/tests/TestingLighting
    RUN_TEST -DPLATFORM=osx
    ```
+
+1. Platform shortcuts:
+   - osx
+   - mxe
+   - ios
+   - android
+   - emscripten
+ 
+***
 
 **Requirement for iOS**
 
