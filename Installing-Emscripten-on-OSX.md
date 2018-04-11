@@ -22,7 +22,7 @@
    export EMSCRIPTEN_PATH=/???/emsdk-portable/emscripten/1.35.0
    ```
 
-1. In order to download (for once) zlib port:
+1. In order to test Emscripten, and to install zlib port:
 
    ```
    cd $EMSCRIPTEN_PATH
