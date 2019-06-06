@@ -3,12 +3,12 @@
 Build for the relevant platform:
 
 ```
-./build-osx.debug.sh
-./build-osx.release.sh
-./build-ios.sh
-./build-android.sh
-./build-emscripten.sh
-./build-mxe.sh
+./build.osx.debug.sh
+./build.osx.release.sh
+./build.ios.sh
+./build.android.sh
+./build.emscripten.sh
+./build.mxe.sh
 ```
 
 The resulting files will be written into the 'tree' submodule folder.
