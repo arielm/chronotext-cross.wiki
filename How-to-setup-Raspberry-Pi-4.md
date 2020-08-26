@@ -1,0 +1,1 @@
+Unlike the other platforms which are cross-compiled on OSX, you must compile directly on a Raspberry Pi.
