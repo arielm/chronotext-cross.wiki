@@ -9,6 +9,7 @@ Build for the relevant platform:
 ./build.android.sh
 ./build.emscripten.sh
 ./build.mxe.sh
+./build.rpi.sh
 ```
 
 The resulting files will be written into the 'tree' submodule folder.
