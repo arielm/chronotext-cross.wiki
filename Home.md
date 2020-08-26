@@ -7,3 +7,5 @@
 [How to rebuild the chronotext-cross library](https://github.com/arielm/chronotext-cross/wiki/How-to-rebuild-the-chronotext-cross-library)
 
 [Installing Emscripten on OSX](https://github.com/arielm/chronotext-cross/wiki/Installing-Emscripten-on-OSX)
+
+[How to setup Raspberry Pi 4](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-4)
