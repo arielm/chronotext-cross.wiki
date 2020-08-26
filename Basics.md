@@ -1,6 +1,6 @@
 **Prerequisites (alternative versions may work)**
 - Development environment:
-  - OSX 10.12.6
+  - OSX 10.12.6 or Raspberry Pi OS Buster
   - [CMake 3.10](http://www.cmake.org)
   - [Ninja 1.8.2](https://ninja-build.org)
 - OSX and iOS platforms:
