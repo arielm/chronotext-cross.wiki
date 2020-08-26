@@ -12,6 +12,8 @@
   - [Instructions](https://github.com/arielm/chronotext-cross/wiki/Emscripten-prerequisites)
 - Android and Windows/MXE:
   - Instructions TBD
+- Raspberry Pi:
+  - [Instructions](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-4)
 
 **Starting point**
 
@@ -35,6 +37,7 @@
    - ios
    - android
    - emscripten
+   - rpi
  
 ***
 
