@@ -10,6 +10,7 @@ Build for the relevant platform:
 ./build.emscripten.sh
 ./build.mxe.sh
 ./build.rpi.sh
+./build.rpi64.sh
 ```
 
 The resulting files will be written into the 'tree' submodule folder.
