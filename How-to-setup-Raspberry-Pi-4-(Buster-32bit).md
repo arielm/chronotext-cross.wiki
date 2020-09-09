@@ -1,6 +1,6 @@
 Unlike the other platforms which are cross-compiled on OSX, you must compile directly on a Raspberry Pi.
 
-Once your Raspberry 4 is configured with Raspberry Pi OS Buster (Desktop), install the following dependencies:
+Once your Raspberry 4 is configured with Raspberry Pi OS Buster 32bit (Desktop), install the following dependencies:
 
 ```
 sudo apt-get install cmake ninja-build
