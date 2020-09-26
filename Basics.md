@@ -1,6 +1,6 @@
 **Prerequisites (alternative versions may work)**
 - Development environment:
-  - OSX 10.12.6 or Raspberry Pi
+  - OSX 10.12.6, Raspberry Pi or Linux
   - [CMake 3.10](http://www.cmake.org)
   - [Ninja 1.8.2](https://ninja-build.org)
 - OSX and iOS platforms:
@@ -13,7 +13,9 @@
 - Android and Windows/MXE:
   - Instructions TBD
 - Raspberry Pi:
-  - [Instructions](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-4)
+  - Instructions: [[1]](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-4-(Buster-32bit)) or [[2]](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-4-(gentoo64))
+- Linux:
+  - [Instructions](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Linux-(Ubuntu-64bit))
 
 **Starting point**
 
@@ -39,6 +41,7 @@
    - emscripten
    - rpi
    - rpi64
+   - linux
  
 ***
 
