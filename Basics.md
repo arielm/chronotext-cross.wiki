@@ -19,14 +19,14 @@
 
 **Starting point**
 
-1. To be done each time Terminal is started:
+1. To be done each time Terminal is started (will set the CROSS_PATH variable):
 
    ```
    cd chronotext-cross
    source setup.sh
    ```
 
-1. In order to run a sketch (e.g. for OSX) from Terminal:
+1. In order to run a sketch (e.g. TestingLighting for OSX) from Terminal:
 
    ```
    cd $CROSS_PATH/tests/TestingLighting
