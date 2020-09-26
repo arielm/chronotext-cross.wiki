@@ -11,6 +11,7 @@ Build for the relevant platform:
 ./build.mxe.sh
 ./build.rpi.sh
 ./build.rpi64.sh
+./build.linux.sh
 ```
 
 The resulting files will be written into the 'tree' submodule folder.
