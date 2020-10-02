@@ -8,7 +8,7 @@
 
 [Installing Emscripten on OSX](https://github.com/arielm/chronotext-cross/wiki/Installing-Emscripten-on-OSX)
 
-[How to setup Raspberry Pi 4 (Buster 32bit)](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-4-(Buster-32bit))
+[How to setup Raspberry Pi 4 (Buster 32bit or 64bit)](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-4-(Buster-32bit-or-64bit)))
 
 [How to setup Raspberry Pi 4 (gentoo64)](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-4-(gentoo64))
 
