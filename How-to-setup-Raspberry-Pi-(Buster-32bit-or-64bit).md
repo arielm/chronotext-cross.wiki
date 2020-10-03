@@ -1,11 +1,11 @@
 Unlike the other platforms which are cross-compiled on OSX, you must compile directly on a Raspberry Pi.
 
-Once your Raspberry 4 is configured with Raspberry Pi OS Buster 32bit or 64bit (Desktop), install the following dependencies:
+Once your Raspberry 3 or 4 is configured with Raspberry Pi OS Buster 32bit or 64bit (Desktop), install the following dependencies:
 
 ```
 sudo apt-get install cmake ninja-build
 sudo apt-get install libboost-system-dev libboost-filesystem-dev
-sudo apt-get install xorg-dev libgl1-mesa-dev
+sudo apt-get install xorg-dev libglu1-mesa-dev
 ```
 
 Then you're ready to clone the repository:
