@@ -1,6 +1,6 @@
 Unlike the other platforms which are cross-compiled on OSX, you must compile directly on a Raspberry Pi.
 
-Once your Raspberry 4 is configured with [Raspberry Pi gentoo64](https://github.com/sakaki-/gentoo-on-rpi-64bit) (Desktop), install the following dependencies:
+Once your Raspberry 3 or 4 is configured with [Raspberry Pi gentoo64](https://github.com/sakaki-/gentoo-on-rpi-64bit) (Desktop), install the following dependencies:
 
 ```
 sudo emerge dev-util/cmake
