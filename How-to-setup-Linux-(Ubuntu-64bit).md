@@ -15,3 +15,5 @@ Then you're ready to clone the repository:
 ```
 git clone --recurse-submodules https://github.com/arielm/chronotext-cross
 ```
+
+Finally, to be done once on this platform: [build the chronotext-cross library](https://github.com/arielm/chronotext-cross/wiki/How-to-rebuild-the-chronotext-cross-library).
