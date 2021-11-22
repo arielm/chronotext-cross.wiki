@@ -1,16 +1,16 @@
 **Prerequisites (alternative versions may work)**
 - Development environment:
-  - OSX 10.12.6, Raspberry Pi or Linux
-  - [CMake 3.10](http://www.cmake.org)
-  - [Ninja 1.8.2](https://ninja-build.org)
+  - OSX, Raspberry Pi or Linux
+  - CMake
+  - Ninja
 - OSX and iOS platforms:
-  - XCode 9.1
+  - XCode
   - Command line tools
 - iOS platform:
   - [ios-deploy](https://github.com/phonegap/ios-deploy)
 - Emscripten:
-  - [Instructions](https://github.com/arielm/chronotext-cross/wiki/Emscripten-prerequisites)
-- Android and Windows/MXE:
+  - [Instructions](https://github.com/arielm/chronotext-cross/wiki/Installing-Emscripten-on-OSX)
+- Android and Windows (mxe):
   - Instructions TBD
 - Raspberry Pi:
   - Instructions: [[1]](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-4-(Buster-32bit)) or [[2]](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-4-(gentoo64))
