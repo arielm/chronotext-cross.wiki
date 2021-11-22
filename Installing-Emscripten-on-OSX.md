@@ -1,25 +1,24 @@
-1. Download and extract [emsdk-portable.tar.gz](https://s3.amazonaws.com/mozilla-games/emscripten/releases/emsdk-portable.tar.gz)
-
-1. Install SDK version 1.35
-
+1. Get the emsk repo
    ```
-   cd /???/emsdk-portable
-   ./emsdk update
-   ./emsdk install sdk-1.35.0-64bit
-   ./emsdk activate sdk-1.35.0-64bit
-   source ./emsdk_env.sh
+   git clone https://github.com/emscripten-core/emsdk.git
+   cd emsk
    ```
 
-1. If python2 is not found, try:
-
+1. Download and install the latest SDK tools
    ```
-   ln -sf /usr/bin/python2.7 /usr/local/bin/python2
+   ./emsdk install latest
+   ```
+
+1. Make the latest SDK active for the current user
+   ```
+   ./emsdk activate latest
    ```
 
 1. To be done each time a Terminal is started:
-
    ```
-   export EMSCRIPTEN_PATH=/???/emsdk-portable/emscripten/1.35.0
+   export EMSCRIPTEN_PATH=/???/emsdk/upstream/emscripten
+   cd $EMSCRIPTEN_PATH
+   source ./emsdk_env.sh
    ```
 
 1. In order to test Emscripten, and to install zlib port:
@@ -27,10 +26,4 @@
    ```
    cd $EMSCRIPTEN_PATH
    emcc tests/hello_world.cpp -s USE_ZLIB=1
-   ```
-
-1. A small correction to be made:
-
-   ```
-   ln -sf $EMSCRIPTEN_PATH/system/lib/libcxxabi/include/cxxabi.h $EMSCRIPTEN_PATH/system/local/include
    ```
