@@ -18,7 +18,7 @@
    ```
    export EMSCRIPTEN_PATH=/???/emsdk/upstream/emscripten
    cd $EMSCRIPTEN_PATH
-   source ./emsdk_env.sh
+   source ../../emsdk_env.sh
    ```
 
 1. In order to test Emscripten, and to install zlib port:
