@@ -6,7 +6,7 @@
 
 [How to rebuild the chronotext-cross library](https://github.com/arielm/chronotext-cross/wiki/How-to-rebuild-the-chronotext-cross-library)
 
-[Installing Emscripten on OSX](https://github.com/arielm/chronotext-cross/wiki/Installing-Emscripten-on-OSX)
+[Installing Emscripten on macOS](https://github.com/arielm/chronotext-cross/wiki/Installing-Emscripten-on-macOS)
 
 [How to setup Raspberry Pi (Buster 32bit or 64bit)](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-(Buster-32bit-or-64bit))
 
