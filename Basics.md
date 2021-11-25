@@ -1,9 +1,9 @@
 **Prerequisites (alternative versions may work)**
 - Development environment:
-  - OSX, Raspberry Pi or Linux
+  - macOS, Raspberry Pi or Linux
   - CMake
   - Ninja
-- OSX and iOS platforms:
+- macOS and iOS platforms:
   - XCode
   - Command line tools
 - iOS platform:
@@ -26,7 +26,7 @@
    source setup.sh
    ```
 
-1. In order to run a sketch (e.g. TestingLighting for OSX) from Terminal:
+1. In order to run a sketch (e.g. TestingLighting for macOS) from Terminal:
 
    ```
    cd $CROSS_PATH/tests/TestingLighting
@@ -45,9 +45,9 @@
  
 ***
 
-**Requirement for iOS**
+**Requirement for iOS (if ios-deploy is used)**
 
-To be done once, in Terminal:
+To be done once, each time Terminal is started:
    ```
    export IOS_DEV_TEAM=??????????
    ```
