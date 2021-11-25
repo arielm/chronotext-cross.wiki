@@ -9,7 +9,7 @@
 - iOS platform:
   - [ios-deploy](https://github.com/phonegap/ios-deploy)
 - Emscripten:
-  - [Instructions](https://github.com/arielm/chronotext-cross/wiki/Installing-Emscripten-on-OSX)
+  - [Instructions](https://github.com/arielm/chronotext-cross/wiki/Installing-Emscripten-on-macOS)
 - Android and Windows (mxe):
   - Instructions TBD
 - Raspberry Pi:
