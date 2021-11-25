@@ -32,12 +32,14 @@
    cd $CROSS_PATH/tests/TestingLighting
    RUN_TEST -DPLATFORM=osx
    ```
+   The resulting executable will be in `build/osx`.
 
 1. Platform shortcuts:
    - osx
    - mxe
    - ios
    - android
+   - android64
    - emscripten
    - rpi
    - rpi64
