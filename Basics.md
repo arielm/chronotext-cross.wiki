@@ -1,4 +1,4 @@
-**Prerequisites (alternative versions may work)**
+**Prerequisites**
 - Development environment:
   - macOS, Raspberry Pi or Linux
   - CMake
