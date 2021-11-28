@@ -21,7 +21,7 @@ How to work with Frame Buffer Objects.\
 [WebGL demo](http://chronotext.org/cross/demos/TestingFBO.html)
 
 ### TestingGeometry
-Ever wanted to draw a cone, a cube or a torus?.\
+Ever wanted to draw a cone, a cube or a torus?\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingGeometry/src) |
 [WebGL demo](http://chronotext.org/cross/demos/TestingGeometry.html)
 
