@@ -10,6 +10,11 @@ Using spheres to (poorly) simulate the motion of the earth around the sun.\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingDrawing3d/src) |
 [WebGL demo](http://chronotext.org/cross/demos/TestingDrawing3d.html)
 
+### TestingExtruding
+How to perform tessellation and extruding in order to create 3d geometry from 2d shapes.\
+[Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingExtruding/src) |
+[WebGL demo](http://chronotext.org/cross/demos/TestingExtruding.html)
+
 ### TestingFBO
 How to work with Frame Buffer Objects.\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingFBO/src) |
@@ -26,7 +31,7 @@ Drawing a bunch of spheres, almost for free.\
 [WebGL demo](http://chronotext.org/cross/demos/TestingInstancing.html)
 
 ### TestingLibJpeg
-How to work with jpeg images, e.g. combining a lightweight jpeg image with a png mask in order to create a transparent sprite.\
+How to work with jpeg images, e.g. combining a lightweight jpeg image with a png mask in order to create a transparent sprite, while enjoying classical paintings.\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingLibJpeg/src) |
 [WebGL demo](http://chronotext.org/cross/demos/TestingLibJpeg.html)
 
@@ -39,3 +44,18 @@ How to work with png images while staring at the sky.\
 How to simulate a point light... The occasion to play with custom shaders.\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingLighting/src) |
 [WebGL demo](http://chronotext.org/cross/demos/TestingLighting.html)
+
+### TestingMotionOnPath
+How to move along smoothly along a path in 2d.\
+[Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingMotionOnPath/src) |
+[WebGL demo](http://chronotext.org/cross/demos/TestingMotionOnPath.html)
+
+### TestingPicking
+The truth about picking... Touch the rotating object in order to "plant" a normal.\
+[Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingPicking/src) |
+[WebGL demo](http://chronotext.org/cross/demos/TestingPicking.html)
+
+### TestingSVG
+How to work with SVG documents... With a special guest.\
+[Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingSVG/src) |
+[WebGL demo](http://chronotext.org/cross/demos/TestingSVG.html)
