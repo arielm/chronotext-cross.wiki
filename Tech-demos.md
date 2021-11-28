@@ -59,3 +59,8 @@ The truth about picking... Touch the rotating object in order to "plant" a norma
 How to work with SVG documents... With a special guest.\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingSVG/src) |
 [WebGL demo](http://chronotext.org/cross/demos/TestingSVG.html)
+
+### TestingTriangle
+Draw your own colored triangle!\
+[Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingTriangle/src) |
+[WebGL demo](http://chronotext.org/cross/demos/TestingTriangle.html)
