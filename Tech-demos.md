@@ -46,7 +46,7 @@ How to simulate a point light... The occasion to play with custom shaders.\
 [WebGL demo](http://chronotext.org/cross/demos/TestingLighting.html)
 
 ### TestingMotionOnPath
-How to move along smoothly along a path in 2d.\
+How to move smoothly along a path in 2d.\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingMotionOnPath/src) |
 [WebGL demo](http://chronotext.org/cross/demos/TestingMotionOnPath.html)
 
