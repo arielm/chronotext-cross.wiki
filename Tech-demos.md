@@ -25,10 +25,10 @@ Ever wanted to draw a cone, a cube or a torus?\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingGeometry/src) |
 [WebGL demo](http://chronotext.org/cross/demos/TestingGeometry.html)
 
-### TestingInstancing
+### TestingStaticInstancing
 Drawing a bunch of spheres, almost for free.\
-[Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingInstancing/src) |
-[WebGL demo](http://chronotext.org/cross/demos/TestingInstancing.html)
+[Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingStaticInstancing/src) |
+[WebGL demo](http://chronotext.org/cross/demos/TestingStaticInstancing.html)
 
 ### TestingLibJpeg
 How to work with jpeg images, e.g. combining a lightweight jpeg image with a png mask in order to create a transparent sprite, while enjoying classical paintings.\
