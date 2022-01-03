@@ -10,6 +10,11 @@ Using spheres to (poorly) simulate the motion of the earth around the sun.\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingDrawing3d/src) |
 [WebGL demo](http://chronotext.org/cross/demos/TestingDrawing3d.html)
 
+### TestingDynamicInstancing
+Animating a bunch of spheres, almost for free.\
+[Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingDynamicInstancing/src) |
+[WebGL demo](http://chronotext.org/cross/demos/TestingDynamicInstancing.html)
+
 ### TestingExtruding
 How to perform tessellation and extruding in order to create 3d geometry from 2d shapes.\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingExtruding/src) |
@@ -24,11 +29,6 @@ How to work with Frame Buffer Objects.\
 Ever wanted to draw a cone, a cube or a torus?\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingGeometry/src) |
 [WebGL demo](http://chronotext.org/cross/demos/TestingGeometry.html)
-
-### TestingStaticInstancing
-Drawing a bunch of spheres, almost for free.\
-[Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingStaticInstancing/src) |
-[WebGL demo](http://chronotext.org/cross/demos/TestingStaticInstancing.html)
 
 ### TestingLibJpeg
 How to work with jpeg images, e.g. combining a lightweight jpeg image with a png mask in order to create a transparent sprite, while enjoying classical paintings.\
@@ -54,6 +54,11 @@ How to move smoothly along a path in 2d.\
 The truth about picking... Touch the rotating object in order to "plant" a normal.\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingPicking/src) |
 [WebGL demo](http://chronotext.org/cross/demos/TestingPicking.html)
+
+### TestingStaticInstancing
+Drawing a bunch of spheres, almost for free.\
+[Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingStaticInstancing/src) |
+[WebGL demo](http://chronotext.org/cross/demos/TestingStaticInstancing.html)
 
 ### TestingSVG
 How to work with SVG documents... With a special guest.\
