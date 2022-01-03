@@ -11,7 +11,7 @@ Using spheres to (poorly) simulate the motion of the earth around the sun.\
 [WebGL demo](http://chronotext.org/cross/demos/TestingDrawing3d.html)
 
 ### TestingDynamicInstancing
-Animating a bunch of spheres, almost for free.\
+Animating a bunch of ducks, almost for free.\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingDynamicInstancing/src) |
 [WebGL demo](http://chronotext.org/cross/demos/TestingDynamicInstancing.html)
 
@@ -56,7 +56,7 @@ The truth about picking... Touch the rotating object in order to "plant" a norma
 [WebGL demo](http://chronotext.org/cross/demos/TestingPicking.html)
 
 ### TestingStaticInstancing
-Drawing a bunch of spheres, almost for free.\
+Drawing a bunch of ducks, almost for free.\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingStaticInstancing/src) |
 [WebGL demo](http://chronotext.org/cross/demos/TestingStaticInstancing.html)
 
