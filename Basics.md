@@ -8,7 +8,7 @@
   - Command line tools
 - iOS platform:
   - [ios-deploy](https://github.com/phonegap/ios-deploy)
-- Emscripten:
+- Browser (emscripten):
   - [Instructions](https://github.com/arielm/chronotext-cross/wiki/Installing-Emscripten-on-macOS)
 - Android and Windows (mxe):
   - Instructions TBD
