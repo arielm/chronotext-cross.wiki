@@ -16,3 +16,5 @@ Build for the relevant platform:
 ```
 
 The resulting files will be written into the 'tree' submodule folder.
+
+Note that all the libs are built in `release` mode, except on macOS where you have an additional `debug` mode (to be used when developing with CLION.)
