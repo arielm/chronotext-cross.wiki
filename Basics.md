@@ -13,7 +13,7 @@
 - Android and Windows (mxe):
   - Instructions TBD
 - Raspberry Pi:
-  - Instructions: [[1]](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-4-(Buster-32bit)) or [[2]](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-4-(gentoo64))
+  - [Instructions](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-4-(Buster-32bit))
 - Linux:
   - [Instructions](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Linux-(Ubuntu-64bit))
 
