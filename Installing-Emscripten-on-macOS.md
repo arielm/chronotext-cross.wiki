@@ -1,7 +1,7 @@
 1. Get the emsk repo
    ```
    git clone https://github.com/emscripten-core/emsdk.git
-   cd emsk
+   cd emsdk
    ```
 
 1. Download and install the latest SDK tools
@@ -16,7 +16,7 @@
 
 1. To be done each time a Terminal is started:
    ```
-   export EMSCRIPTEN_PATH=/???/emsdk/upstream/emscripten
+   export EMSCRIPTEN_PATH=/path-to/emsdk/upstream/emscripten
    cd $EMSCRIPTEN_PATH
    source ../../emsdk_env.sh
    ```
