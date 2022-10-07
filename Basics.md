@@ -10,7 +10,9 @@
   - [ios-deploy](https://github.com/phonegap/ios-deploy)
 - Browser (emscripten):
   - [Instructions](https://github.com/arielm/chronotext-cross/wiki/Installing-Emscripten-on-macOS)
-- Android and Windows (mxe):
+- Android:
+  - Android Studio
+- Windows (mxe):
   - Instructions TBD
 - Raspberry Pi:
   - [Instructions](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-4-(Buster-32bit))
@@ -19,12 +21,7 @@
 
 **Starting point**
 
-1. To be done each time Terminal is started (will set the CROSS_PATH variable):
-
-   ```
-   cd chronotext-cross
-   source setup.sh
-   ```
+1. Follow the instructions in [Hello, world](https://arielm.github.io/cross-blog/2022/10/06/hello-world.html) and [Running in the browser](https://arielm.github.io/cross-blog/2022/10/06/running-in-the-browser.html) from the blog.
 
 1. In order to run a sketch (e.g. TestingLighting for macOS) from Terminal:
 
