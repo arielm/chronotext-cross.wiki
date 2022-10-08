@@ -3,12 +3,14 @@ Some demos demonstrating the capabilities of chronotext-cross:
 ### TestingDrawing2d
 Beware of alien abduction while learning how to draw 2d shapes and sprites.\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingDrawing2d/src) |
-[WebGL demo](https://arielmalka.com/cross/demos/TestingDrawing2d.html)
+[WebGL demo](https://arielmalka.com/cross/demos/TestingDrawing2d.html) |
+[blog post](https://arielm.github.io/cross-blog/2022/10/07/drawing-a-2d-scene.html)
 
 ### TestingDrawing3d
 Using spheres to (poorly) simulate the motion of the earth around the sun.\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingDrawing3d/src) |
-[WebGL demo](https://arielmalka.com/cross/demos/TestingDrawing3d.html)
+[WebGL demo](https://arielmalka.com/cross/demos/TestingDrawing3d.html) |
+[blog post](https://arielm.github.io/cross-blog/2022/10/08/drawing-a-3d-scene.html)
 
 ### TestingDynamicInstancing
 Animating a bunch of ducks, almost for free.\
@@ -43,7 +45,8 @@ How to work with png images while staring at the sky.\
 ### TestingLighting
 How to simulate a point light... The occasion to play with custom shaders.\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingLighting/src) |
-[WebGL demo](https://arielmalka.com/cross/demos/TestingLighting.html)
+[WebGL demo](https://arielmalka.com/cross/demos/TestingLighting.html) |
+[blog post](https://arielm.github.io/cross-blog/2022/10/08/working-with-lighting-and-custom-shaders.html)
 
 ### TestingMotionOnPath
 How to move smoothly along a path in 2d.\
@@ -68,4 +71,5 @@ How to work with SVG documents... With a special guest.\
 ### TestingTriangle
 Draw your own colored triangle!\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingTriangle/src) |
-[WebGL demo](https://arielmalka.com/cross/demos/TestingTriangle.html)
+[WebGL demo](https://arielmalka.com/cross/demos/TestingTriangle.html) |
+[blog post](https://arielm.github.io/cross-blog/2022/10/06/drawing-a-triangle.html)
