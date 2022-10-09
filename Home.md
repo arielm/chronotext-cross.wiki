@@ -2,10 +2,6 @@
 
 [Tech demos](https://github.com/arielm/chronotext-cross/wiki/Tech-demos)
 
-[How to import a project into CLION](https://github.com/arielm/chronotext-cross/wiki/How-to-import-a-project-into-CLION)
-
-[How to duplicate a CLION project](https://github.com/arielm/chronotext-cross/wiki/How-to-duplicate-a-CLION-project)
-
 [How to rebuild the chronotext-cross library](https://github.com/arielm/chronotext-cross/wiki/How-to-rebuild-the-chronotext-cross-library)
 
 [Installing Emscripten on macOS](https://github.com/arielm/chronotext-cross/wiki/Installing-Emscripten-on-macOS)
