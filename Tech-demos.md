@@ -51,7 +51,8 @@ How to simulate a point light... The occasion to play with custom shaders.\
 ### TestingMotionOnPath
 How to move smoothly along a path in 2d.\
 [Source](https://github.com/arielm/chronotext-cross/tree/master/tests/TestingMotionOnPath/src) |
-[WebGL demo](https://arielmalka.com/cross/demos/TestingMotionOnPath.html)
+[WebGL demo](https://arielmalka.com/cross/demos/TestingMotionOnPath.html) |
+[blog post](https://arielm.github.io/cross-blog/2022/10/10/moving-on-paths.html)
 
 ### TestingPicking
 The truth about picking... Touch the rotating object in order to "plant" a normal.\
