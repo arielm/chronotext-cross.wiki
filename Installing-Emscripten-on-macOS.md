@@ -25,5 +25,5 @@
 
    ```
    cd $EMSCRIPTEN_PATH
-   emcc tests/hello_world.cpp -s USE_ZLIB=1
+   emcc test/hello_world.cpp -s USE_ZLIB=1
    ```
