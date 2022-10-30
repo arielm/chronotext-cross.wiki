@@ -13,7 +13,7 @@
 - Android:
   - Android Studio
 - Windows (mxe):
-  - Instructions TBD
+  - [Instructions](https://github.com/arielm/chronotext-cross/wiki/Installing-MXE-on-macOS)
 - Raspberry Pi:
   - [Instructions](https://github.com/arielm/chronotext-cross/wiki/How-to-setup-Raspberry-Pi-4-(Buster-32bit))
 - Linux:
